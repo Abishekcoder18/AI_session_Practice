@@ -1,3 +1,4 @@
+# Study hours per week for eight students. No labels are given.
 hours = [1, 2, 2, 3, 9, 10, 11, 12]
 
 centres = [hours[0], hours[1]]
